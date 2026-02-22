@@ -1,0 +1,27 @@
+.idea
+.pytest_cache
+.coverage
+htmlcov
+.nox
+.python-version
+coverage.xml
+*.env
+.env.backup
+.venv
+
+# byte-compiled / optimized
+__pycache__
+*.pyc
+*.egg-info
+
+# packaging / distribution
+site
+dist
+build
+staticfiles
+
+# others
+db.sqlite3
+health_check_storage_test
+
+.qodo
